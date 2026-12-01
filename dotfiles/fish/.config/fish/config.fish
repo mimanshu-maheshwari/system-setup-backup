@@ -6,3 +6,9 @@ if status is-interactive
     zoxide init fish | source
     starship init fish | source
 end
+
+if status is-interactive
+    and set -q ALACRITTY
+    and not set -q TMUX
+    exec tmux new-session -A -s main
+end
