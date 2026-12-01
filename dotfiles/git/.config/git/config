@@ -33,6 +33,10 @@
 
 [filter "lfs"]
 	smudge = git-lfs smudge -- %f
+
+[help]
+  autocorrect = prompt
+
 	process = git-lfs filter-process
 	required = true
 	clean = git-lfs clean -- %f
