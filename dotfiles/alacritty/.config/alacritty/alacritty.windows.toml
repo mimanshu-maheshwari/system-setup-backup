@@ -3,17 +3,18 @@ import             = [ "./base16-alacritty/colors/base16-atelier-forest.toml"]
 #live_config_reload = true
 
 [terminal]
-shell = { program = "wsl", args = ["-d", "Ubuntu"]}
+shell = { program = "wsl", args = ["-d", "Ubuntu", "--cd", "~"]}
 
 [env]
 TERM = "xterm-256color"
 COLORTERM = "truecolor"
 ALACRITTY = "1"
+WSLENV = "ALACRITTY/u"
 
 [window]
 startup_mode    = "Maximized"
 decorations     = "None"
-opacity         = 0.90
+opacity         = 0.85
 blur            = true
 dynamic_padding = true
 dynamic_title   = true
